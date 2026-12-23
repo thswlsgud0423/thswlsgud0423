@@ -1,6 +1,8 @@
 ### Hi, I'm Jinhyung
 
-I build machine learning models, data analyses and small apps.
+- B.Sc. in Artificial Intelligence, Johannes Kepler University Linz (JKU)
+- Currently serving in the Korean Army as a programmer
+- Interested in data science and finance
 
 **Currently** — replicating *Lazy Prices* (Cohen, Malloy & Nguyen, 2020): do changes in 10-K filings predict stock returns?
 
@@ -8,7 +10,6 @@ I build machine learning models, data analyses and small apps.
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ---
