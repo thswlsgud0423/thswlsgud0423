@@ -63,7 +63,7 @@
 - [finance](https://github.com/thswlsgud0423/finance) — strategies that try to beat the S&P 500
 
 **Study**
-- Coming soon
+- *Learning Data Science* — Sam Lau, Joseph Gonzalez & Deborah Nolan (O'Reilly) · in progress
 
 </details>
 
