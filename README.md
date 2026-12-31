@@ -32,10 +32,6 @@
       <a href="https://github.com/thswlsgud0423/Audio_Tagging_Jimmy"><b>Audio_Tagging_Jimmy</b></a><br>
       <sub>Audio tagging, built for Practical Work in AI.</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/thswlsgud0423/wheredoimeetmyhomies"><b>wheredoimeetmyhomies</b></a><br>
-      <sub>Finds a fair place for a group of friends to meet.</sub>
-    </td>
   </tr>
 </table>
 
@@ -48,7 +44,6 @@
 
 **Projects**
 - [Audio_Tagging_Jimmy](https://github.com/thswlsgud0423/Audio_Tagging_Jimmy) — audio tagging
-- [KD_DCASE2025](https://github.com/thswlsgud0423/KD_DCASE2025) — knowledge distillation for DCASE 2025
 - [Learning_Mario](https://github.com/thswlsgud0423/Learning_Mario) — Deep Q-Network agent for Mario
 
 **Study**
@@ -63,7 +58,7 @@
 - [finance](https://github.com/thswlsgud0423/finance) — strategies that try to beat the S&P 500
 
 **Study**
-- *Learning Data Science* — Sam Lau, Joseph Gonzalez & Deborah Nolan (O'Reilly) · in progress
+- [*Learning Data Science*](https://github.com/thswlsgud0423/learning-data-science) — Sam Lau, Joseph Gonzalez & Deborah Nolan (O'Reilly) · in progress
 
 </details>
 
